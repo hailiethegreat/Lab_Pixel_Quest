@@ -35,9 +35,9 @@ public class HW2PlayerShoot : MonoBehaviour
     {
         if (Input.GetKeyDown(KeyCode.Mouse0) && _canShoot)
         {
-            GameObject bullet = Instantiate(prefab, bulletSpawn.position, Quaternion.identity);
+            GameObject Bullet = Instantiate(prefab, bulletSpawn.position, Quaternion.identity);
 
-            bullet.transform.SetParent(bulletTrash);
+            Bullet.transform.SetParent(bulletTrash);
 
             _canShoot = false;
 
